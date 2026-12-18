@@ -114,7 +114,8 @@ ul{margin:0;padding:0;list-style:none}
 .chip{font-size:12.5px;font-weight:600;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.75);border:1px solid rgba(200,162,74,.3);color:#6B4A3C}
 .hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .hero__cta .btn{flex:1 1 auto;min-width:0}
-.hero__price{display:flex;align-items:baseline;gap:10px;margin-top:22px;font-size:14px;color:var(--brown-soft)}
+.hero__price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:22px;font-size:14px;color:var(--brown-soft)}
+.hero__price b,.hero__price s{white-space:nowrap}
 .hero__price b{font-family:var(--display);font-size:26px;color:var(--brown)}
 .hero__price s{color:rgba(59,42,35,.4)}
 .hero__media{position:relative}
@@ -156,7 +157,7 @@ ul{margin:0;padding:0;list-style:none}
 .price-row{display:flex;align-items:baseline;gap:12px;margin-top:18px;flex-wrap:wrap}
 .price{font-family:var(--display);font-size:clamp(30px,6vw,40px);font-weight:700;color:var(--brown);line-height:1}
 .price small{font-size:15px;font-weight:600;color:var(--brown-soft);margin-inline-start:6px}
-.price s{font-size:16px;color:rgba(59,42,35,.38);font-weight:500}
+.price s{white-space:nowrap;font-size:16px;color:rgba(59,42,35,.38);font-weight:500}
 .save-tag{background:rgba(246,201,210,.55);color:#8C3F55;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
 .product__desc{margin-top:16px;color:var(--brown-soft);font-size:15.5px}
 .opt-label{font-size:13px;font-weight:700;color:var(--brown);margin:22px 0 10px;display:block}
